@@ -45,5 +45,5 @@ assets/
 - **Styling flows from the tokens** in the `:root` block at the top of
   `style.css` (colours, type scale, spacing, radii, shadows). Change a token
   rather than hard-coding a value.
-- **Event details live in `index.html`**: the hero chips (`.chip--tbd`) carry the
-  date, time, and venue. They currently read TBD.
+- **Event details live in `index.html`**: the hero chips carry the
+  date, time, and venue (Saturday, March 13, 2027, 8am–8pm, Naperville North High School).

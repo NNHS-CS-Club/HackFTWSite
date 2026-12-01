@@ -10,7 +10,7 @@ Live at: https://hackforthe.world
 
 ```
 index.html              Landing page: hero, about, FAQ, sponsors, CTA, footer
-venue/index.html        Venue page: TBD notice, map, venue/parking cards
+venue/index.html        Venue page: event notice, map, venue/parking cards
 assets/
   css/style.css         The one stylesheet, shared by every page
   js/main.js            Progressive enhancement only
@@ -97,10 +97,10 @@ the `:focus-visible` outline.
 
 ## Editing Guidelines
 
-1. **Event details** live in the hero of `index.html` as `.chip--tbd` chips
-   (date/time, venue) plus `.hero__note`. They currently read **TBD** — the
-   date, time, and venue have not been decided. The CTA band and the venue
-   page's `.notice` repeat that; update all of them together.
+1. **Event details** live in the hero of `index.html` as `.chip` chips
+   (date/time, venue) plus `.hero__note`. They currently read Saturday, March 13, 2027, 8am-8pm at
+   Naperville North High School. The venue page's `.notice` repeats that;
+   update both together.
 2. **Adding a sponsor:** drop the PNG (and WebP, if smaller) into
    `assets/img/sponsors/`, then add a `<picture>` to `.sponsors__logos`.
 3. **New page:** copy `venue/index.html`, fix the `../` depth on every asset
